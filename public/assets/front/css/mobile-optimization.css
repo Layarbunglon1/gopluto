@@ -1,0 +1,279 @@
+/* Frontend mobile optimization */
+@media (max-width: 991.98px) {
+  html,
+  body,
+  .pages,
+  main,
+  section {
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  .mobilemenuoffcanvas.offcanvas,
+  .mobilemenuoffcanvas.offcanvas-start {
+    position: fixed;
+    left: 0;
+    max-width: min(300px, 85vw);
+  }
+
+  .mobilemenuoffcanvas.offcanvas-start:not(.show):not(.showing) {
+    display: none;
+    transform: translateX(-100%) !important;
+  }
+
+  .mobilemenuoffcanvas.offcanvas-start.show,
+  .mobilemenuoffcanvas.offcanvas-start.showing {
+    display: block;
+    transform: translateX(0) !important;
+  }
+
+  .header-area .header-top .container,
+  .header-area .header-top .header-top-left,
+  .header-area .header-top .header-top-center,
+  .header-area .header-top .header-top-right {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .header-area .header-top .container {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .header-area .header-top-left a,
+  .header-area .header-top-left span,
+  .header-area .header-top-center span,
+  .header-area .header-top-right .btn,
+  .header-area .header-top-right .dropdown-toggle {
+    word-break: break-word;
+    white-space: normal;
+  }
+
+  .header-area .navbar .container,
+  .header-area .navbar .container-fluid {
+    gap: 12px;
+  }
+
+  .header-area .navbar-brand img,
+  .mobilemenuoffcanvas .navbar-brand img {
+    max-width: min(160px, 45vw);
+    height: auto;
+  }
+
+  .header-area .navbar-right {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  .header-area .navbar-right .reservation-btn,
+  .header-area .navbar-right .item,
+  .mobilemenuoffcanvas .menu-action-item-wrapper .group-buttons,
+  .mobilemenuoffcanvas .navbar-right {
+    width: 100%;
+  }
+
+  .header-area .navbar-right .reservation-btn .thm-btn,
+  .mobilemenuoffcanvas .group-buttons .dropdown,
+  .mobilemenuoffcanvas .group-buttons .language,
+  .mobilemenuoffcanvas .navbar-right .item,
+  .mobilemenuoffcanvas .navbar-right .btn-icon,
+  .mobilemenuoffcanvas .navbar-right .thm-btn {
+    width: 100%;
+  }
+
+  .mobilemenuoffcanvas .group-buttons,
+  .mobilemenuoffcanvas .navbar-right {
+    display: grid;
+    gap: 12px;
+  }
+
+  .mobilemenuoffcanvas .nice-select,
+  .mobilemenuoffcanvas .dropdown-toggle {
+    width: 100%;
+  }
+
+  .mobilemenuoffcanvas .btn-icon,
+  .mobilemenuoffcanvas .thm-btn,
+  .header-area .navbar-right .reservation-btn .thm-btn {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero-image,
+  .hero-image img,
+  .banner-image,
+  .banner-image img,
+  .banner-img,
+  .banner-img img,
+  .about-image,
+  .about-image img,
+  [class*="hero-image"] img,
+  [class*="banner-image"] img {
+    max-width: 100%;
+    height: auto;
+    inset-inline-start: auto;
+    inset-inline-end: auto;
+  }
+
+  .banner-img,
+  .about-image,
+  .choose-content,
+  .feature-content,
+  .about-content {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    max-width: 100%;
+  }
+
+  .banner-area,
+  .about-section,
+  .choose-area,
+  .feature-area,
+  .featured-section,
+  .categori-section {
+    overflow: hidden;
+  }
+
+  .banner-area .row,
+  .about-section .row,
+  .choose-area .row,
+  .feature-area .row {
+    row-gap: 20px;
+  }
+
+  .banner-area [class*="col-"],
+  .about-section [class*="col-"],
+  .choose-area [class*="col-"],
+  .feature-area [class*="col-"] {
+    max-width: 100%;
+  }
+
+  .banner-area .title,
+  .choose-area .title,
+  .feature-area .title,
+  .about-section .title,
+  .banner-area .text,
+  .choose-area .text,
+  .feature-area .text,
+  .about-section .text {
+    word-break: break-word;
+  }
+
+  .d-flex.align-items-center {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .d-flex.align-items-center .btn,
+  .d-flex.align-items-center .video-btn,
+  .d-flex.align-items-center .icon,
+  .d-flex.align-items-center .content {
+    max-width: 100%;
+  }
+
+  .swiper,
+  .swiper-wrapper,
+  .slick-slider,
+  .slick-list {
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .swiper-slide,
+  .slick-slide {
+    box-sizing: border-box;
+  }
+
+  .swiper-slide > * {
+    max-width: 100%;
+  }
+
+  .table,
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .modal-dialog {
+    margin: 1rem;
+  }
+
+  .checkout-area .order-item,
+  .cart-area .table,
+  .wishlist-area .table,
+  .dashboard-area .table {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .header-area .header-top {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .header-area .header-top .container,
+  .header-area .navbar .container,
+  .header-area .navbar .container-fluid,
+  .mobilemenuoffcanvas .offcanvas-body {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .header-area .header-top-left,
+  .header-area .header-top-center,
+  .header-area .header-top-right {
+    width: 100%;
+  }
+
+  .header-area .header-top-right {
+    gap: 8px;
+  }
+
+  .header-area .header-top-right .language,
+  .header-area .header-top-right .dropdown,
+  .header-area .header-top-right .user-btn {
+    width: 100%;
+  }
+
+  .header-area .header-top-right .nice-select,
+  .header-area .header-top-right .dropdown-toggle {
+    width: 100%;
+  }
+
+  .header-area .navbar-right {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .header-area .navbar-right .btn-icon,
+  .header-area .navbar-right .reservation-btn .thm-btn {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .breadcrumb-area .breadcrumb-content h2,
+  .page-title h2,
+  .home-banner h1,
+  .hero-content h1,
+  .banner-area h1,
+  .banner-area h2,
+  .choose-area h2,
+  .feature-area h2,
+  .about-section h2 {
+    word-break: break-word;
+  }
+
+  .cookie {
+    left: 10px;
+    right: 10px;
+    width: auto;
+  }
+}
